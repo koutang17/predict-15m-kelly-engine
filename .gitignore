@@ -1,0 +1,23 @@
+# 运行时与敏感文件（T4.2c）
+.env
+.env.*
+!.env.example
+*.bak_*
+*.sqlite
+*.sqlite-*
+*.log
+*.csv
+*.jsonl
+predict_live_state_*.json
+heartbeat_*.json
+account_config_*.json
+!src/account_config.example.json
+account_mode*.json
+notify_config.json
+kelly_p_table_*.json
+orderbook_audit*.jsonl
+baw_home*/
+baw_b/
+node_modules/
+__pycache__/
+*.pyc
