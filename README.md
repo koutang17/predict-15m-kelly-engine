@@ -1,5 +1,9 @@
 # Predict-15m Kelly Engine
 
+[![CI](https://github.com/koutang17/predict-15m-kelly-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/koutang17/predict-15m-kelly-engine/actions/workflows/ci.yml)
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/release/python-3130/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A production-hardened, 7x24 automated trading and microstructure research framework for 15-minute binary prediction markets (BTC/ETH Up-or-Down contracts), built with **zero-dependency Python 3.13 standard library**, **SQLite WAL idempotent ledgering**, **Fail-Closed risk controls**, and an **automated 48-test verification suite**.
 
 > **Disclaimer**: This repository is an open-source quantitative engineering framework and empirical microstructure study. It is not financial advice and makes no guarantee of future profitability.
